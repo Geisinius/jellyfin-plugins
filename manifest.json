@@ -26,6 +26,14 @@
     "description": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.2.1.0",
+        "changelog": "Der Zurück-Pfeil oben links beendet jetzt wie das × die gesamte Rotation, stoppt Autoscroll und entfernt die seitlichen Bedienelemente.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.2.1-Jellyfin-12.4.zip",
+        "checksum": "c2d7028954186ba99d00aa82222cee31",
+        "timestamp": "2026-12-30T21:56:39Z"
+      },
+      {
         "version": "0.2.0.0",
         "changelog": "Zwei bis fünf Jellyfin-Originalplayer, Folgenwechsel im selben Platz und optionaler Autoscroll.",
         "targetAbi": "12.4.0.0",
