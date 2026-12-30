@@ -9,6 +9,14 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.5.3.0",
+        "changelog": "Poster-Schaltflächen reagieren separat: Plus und Haken ändern die JellyTok-Rotation. Die übrige Posterfläche öffnet die Titeldetails.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyBall-0.5.3-Jellyfin-12.4.zip",
+        "checksum": "9cb852967b235087493439cc339d2048",
+        "timestamp": "2026-12-30T22:50:45Z"
+      },
+      {
         "version": "0.5.2.0",
         "changelog": "Gewölbte Posterwand mit sechs Themen, Zoom und Richtungssteuerung.",
         "targetAbi": "12.4.0.0",
