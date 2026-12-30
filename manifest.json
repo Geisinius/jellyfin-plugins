@@ -36,6 +36,14 @@
     "description": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.3.2.0",
+        "changelog": "Beim Beenden aktualisiert JellyTok „Weiterschauen“ und „Als Nächstes“ auf der Startseite, auch nach mehreren Folgen. Kein Neuladen der Seite erforderlich.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.3.2-Jellyfin-12.4.zip",
+        "checksum": "d9f876f833edebd9f952ccee58702fe0",
+        "timestamp": "2026-12-30T23:41:59Z"
+      },
+      {
         "version": "0.3.1.0",
         "changelog": "↑ und ↓ wechseln Videos. ← und → spulen im Jellyfin-Player. Die Bibliothek lädt sichtbare Bilder zuerst und verwendet kürzlich geladene Treffer erneut.",
         "targetAbi": "12.4.0.0",
