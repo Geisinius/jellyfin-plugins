@@ -1,0 +1,38 @@
+[
+  {
+    "name": "JellyBall",
+    "guid": "974ff6f5-d173-4bf3-a33b-8a425c226ef1",
+    "owner": "Geisinius",
+    "category": "General",
+    "overview": "Filme und Staffeln auf einer gewölbten Posterwand entdecken.",
+    "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
+    "versions": [
+      {
+        "version": "0.5.2.0",
+        "changelog": "Gewölbte Posterwand mit sechs Themen, Zoom und Richtungssteuerung.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyBall-0.5.2-Jellyfin-12.4.zip",
+        "checksum": "d8ebf913346e8869d86efd1e5155455c",
+        "timestamp": "2026-12-30T21:39:34Z"
+      }
+    ]
+  },
+  {
+    "name": "JellyTok",
+    "guid": "7845828c-89e5-4b24-a21e-320b794831ec",
+    "owner": "Geisinius",
+    "category": "General",
+    "overview": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll.",
+    "description": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll. Für Jellyfin Web mit File Transformation 3.x.",
+    "versions": [
+      {
+        "version": "0.2.0.0",
+        "changelog": "Zwei bis fünf Jellyfin-Originalplayer, Folgenwechsel im selben Platz und optionaler Autoscroll.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.2.0-Jellyfin-12.4.zip",
+        "checksum": "da2bccd509f2e679bfca2b8e046c3833",
+        "timestamp": "2026-12-30T21:39:54Z"
+      }
+    ]
+  }
+]
