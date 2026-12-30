@@ -1,6 +1,7 @@
 [
   {
     "name": "JellyBall",
+    "imageUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/assets/JellyBall.png",
     "guid": "974ff6f5-d173-4bf3-a33b-8a425c226ef1",
     "owner": "Geisinius",
     "category": "General",
@@ -19,6 +20,7 @@
   },
   {
     "name": "JellyTok",
+    "imageUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/assets/JellyTok.png",
     "guid": "7845828c-89e5-4b24-a21e-320b794831ec",
     "owner": "Geisinius",
     "category": "General",
