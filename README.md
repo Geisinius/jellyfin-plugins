@@ -40,7 +40,7 @@ Wähle über **+** auf den Postern oder in der Suche zwei bis fünf Videos aus. 
 | Video wechseln | Mausrad, vertikal wischen oder Pfeiltasten |
 | Rotation bearbeiten | Listensymbol rechts |
 | Autoscroll ein- oder ausschalten | Uhrsymbol rechts · beim Öffnen aus |
-| Zeit pro Video einstellen | In der Rotation 1–3.600 Sekunden wählen |
+| Zeit pro Video einstellen | Minuten und Sekunden eingeben (0:01 bis 60:00). Der Browser merkt sich die Dauer pro Benutzer. |
 | Alle Player und den Timer schließen | Zurück-Pfeil oben links, **×** rechts oder <kbd>Esc</kbd> |
 
 ## Updates
