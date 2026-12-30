@@ -28,6 +28,14 @@
     "description": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.3.1.0",
+        "changelog": "↑ und ↓ wechseln Videos. ← und → spulen im Jellyfin-Player. Die Bibliothek lädt sichtbare Bilder zuerst und verwendet kürzlich geladene Treffer erneut.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.3.1-Jellyfin-12.4.zip",
+        "checksum": "3f9983d35a5fa80afe8ccd2de026627b",
+        "timestamp": "2026-12-30T22:39:35Z"
+      },
+      {
         "version": "0.3.0.0",
         "changelog": "Autoscroll merkt sich Minuten und Sekunden pro Benutzer im Browser. Ein gedrückter Zurück-Pfeil verhindert, dass der Timer während des Klicks den Player wechselt.",
         "targetAbi": "12.4.0.0",
