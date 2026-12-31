@@ -1,7 +1,6 @@
 [
   {
-    "name": "JellyBall",
-    "imageUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/assets/JellyBall.png",
+    "name": "MediaSphere",
     "guid": "974ff6f5-d173-4bf3-a33b-8a425c226ef1",
     "owner": "Geisinius",
     "category": "General",
@@ -9,88 +8,33 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
-        "version": "0.5.3.0",
-        "changelog": "Poster-Schaltflächen reagieren separat: Plus und Haken ändern die JellyTok-Rotation. Die übrige Posterfläche öffnet die Titeldetails.",
+        "version": "0.6.0.0",
+        "changelog": "Neuer Name für JellyBall. Gleiche Plugin-ID, öffentliche Quellen und GPLv3.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyBall-0.5.3-Jellyfin-12.4.zip",
-        "checksum": "9cb852967b235087493439cc339d2048",
-        "timestamp": "2026-12-30T22:50:45Z"
-      },
-      {
-        "version": "0.5.2.0",
-        "changelog": "Gewölbte Posterwand mit sechs Themen, Zoom und Richtungssteuerung.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyBall-0.5.2-Jellyfin-12.4.zip",
-        "checksum": "d8ebf913346e8869d86efd1e5155455c",
-        "timestamp": "2026-12-30T21:39:34Z"
+        "sourceUrl": "https://github.com/Geisinius/MediaSphere/releases/download/v0.6.0/MediaSphere-0.6.0.zip",
+        "checksum": "f5e15badcd621f91da6b305af32ffb6d",
+        "timestamp": "2026-12-31T03:49:59Z"
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/assets/MediaSphere.png"
   },
   {
-    "name": "JellyTok",
-    "imageUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/assets/JellyTok.png",
+    "name": "HyperZap",
     "guid": "7845828c-89e5-4b24-a21e-320b794831ec",
     "owner": "Geisinius",
     "category": "General",
-    "overview": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll.",
-    "description": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll. Für Jellyfin Web mit File Transformation 3.x.",
+    "overview": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen.",
+    "description": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
-        "version": "0.4.2.0",
-        "changelog": "JellyTok öffnet zuerst die Auswahl. Liste leeren, transparente Listen und neue Schaltfläche zum Zurücksetzen der Suche. Playerleiste wird erneut geprüft und Hintergrundplayer werden gezielt geschlossen.",
+        "version": "0.5.0.0",
+        "changelog": "Neuer Name für JellyTok. Gleiche Plugin-ID, gespeicherte Rotation und Optionen bleiben erhalten. Öffentliche Quellen und GPLv3.",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.4.2-Jellyfin-12.4.zip",
-        "checksum": "47c898c0417ef2620a7896a70ae754a3",
-        "timestamp": "2026-12-31T02:26:08Z"
-      },
-      {
-        "version": "0.4.1.0",
-        "changelog": "Rotation direkt im Webplayer ein- und ausschalten, laufendes Video beibehalten und Pausen je Platz merken. Kompaktes Menü unten rechts, Schiebeschalter, optionale Timer- und Schalteranzeige, Dauer per Mausrad, schnellere Startliste und Geräteprüfung.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.4.1-Jellyfin-12.4.zip",
-        "checksum": "e8ab5d56dab0d443dbe2c67c31c455e4",
-        "timestamp": "2026-12-31T02:08:35Z"
-      },
-      {
-        "version": "0.3.2.0",
-        "changelog": "Beim Beenden aktualisiert JellyTok „Weiterschauen“ und „Als Nächstes“ auf der Startseite, auch nach mehreren Folgen. Kein Neuladen der Seite erforderlich.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.3.2-Jellyfin-12.4.zip",
-        "checksum": "d9f876f833edebd9f952ccee58702fe0",
-        "timestamp": "2026-12-30T23:41:59Z"
-      },
-      {
-        "version": "0.3.1.0",
-        "changelog": "↑ und ↓ wechseln Videos. ← und → spulen im Jellyfin-Player. Die Bibliothek lädt sichtbare Bilder zuerst und verwendet kürzlich geladene Treffer erneut.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.3.1-Jellyfin-12.4.zip",
-        "checksum": "3f9983d35a5fa80afe8ccd2de026627b",
-        "timestamp": "2026-12-30T22:39:35Z"
-      },
-      {
-        "version": "0.3.0.0",
-        "changelog": "Autoscroll merkt sich Minuten und Sekunden pro Benutzer im Browser. Ein gedrückter Zurück-Pfeil verhindert, dass der Timer während des Klicks den Player wechselt.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.3.0-Jellyfin-12.4.zip",
-        "checksum": "9be2e59b498dbeded6fdc177bba28bda",
-        "timestamp": "2026-12-30T22:21:22Z"
-      },
-      {
-        "version": "0.2.1.0",
-        "changelog": "Der Zurück-Pfeil oben links beendet jetzt wie das × die gesamte Rotation, stoppt Autoscroll und entfernt die seitlichen Bedienelemente.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.2.1-Jellyfin-12.4.zip",
-        "checksum": "c2d7028954186ba99d00aa82222cee31",
-        "timestamp": "2026-12-30T21:56:39Z"
-      },
-      {
-        "version": "0.2.0.0",
-        "changelog": "Zwei bis fünf Jellyfin-Originalplayer, Folgenwechsel im selben Platz und optionaler Autoscroll.",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.2.0-Jellyfin-12.4.zip",
-        "checksum": "da2bccd509f2e679bfca2b8e046c3833",
-        "timestamp": "2026-12-30T21:39:54Z"
+        "sourceUrl": "https://github.com/Geisinius/HyperZap/releases/download/v0.5.0/HyperZap-0.5.0.zip",
+        "checksum": "982753d68d182085c2c8fdc0f6558d04",
+        "timestamp": "2026-12-31T03:50:08Z"
       }
-    ]
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/assets/HyperZap.png"
   }
 ]
