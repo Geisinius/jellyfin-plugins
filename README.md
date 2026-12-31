@@ -62,7 +62,19 @@ Each slot loads a separate Jellyfin player. Only one plays at a time. If you ena
 
 ## Updates
 
-By default, Jellyfin checks at startup and every 24 hours. To update now, run **Dashboard → Scheduled Tasks → Update Plugins**. Wait for the task to finish, restart Jellyfin, and reload the web page. [Versions and release notes](manifest.json)
+The [package list](manifest.json) shows the latest release of each plugin first and retains earlier releases. By default, Jellyfin checks at startup and every 24 hours.
+
+1. Run **Dashboard → Scheduled Tasks → Update Plugins** once and wait for it to finish.
+2. Restart Jellyfin. If Jellyfin downloads the package during that startup, wait for the task to finish and restart the server once more.
+3. Check **Dashboard → Plugins** and the latest startup log for the version Jellyfin actually loaded. Then reload the browser with <kbd>Ctrl</kbd> + <kbd>F5</kbd>.
+
+### Multiple JellyTok folders or missing plugin
+
+Several version folders can coexist during an update. In a Jellyfin 12.4 test with catalog versions 0.3.2, 0.4.1 and 0.4.2, only `JellyTok_0.4.2.0` remained after restart. Before restart, more than one `meta.json` reported `Active`.
+
+- **Missing from the dashboard:** First record folder names, `version` and `status` from each `meta.json`, and lines containing `JellyTok` or `Unable to delete` from the latest startup log. With Docker, check that the appdata directory belongs to the running container and that Jellyfin can write to and delete from the plugin directory.
+- **Clean reinstall:** Stop the server. Move only the JellyTok folders to a backup location outside the entire plugin directory. Leave JellyBall, File Transformation and `configurations` untouched. Start Jellyfin, install JellyTok once from the catalog and restart. Verify the loaded version and startup log before discarding the backup.
+- **Active plugin but no menu:** Check File Transformation and look for `JellyTok: Webintegration registriert` in the startup log. Open Jellyfin Web directly in a desktop browser and reload. Keep your site data to preserve your saved rotation.
 
 ## Help
 

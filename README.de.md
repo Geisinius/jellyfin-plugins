@@ -62,7 +62,19 @@ Jeder Platz lädt einen eigenen Jellyfin-Player. Nur einer spielt. Ist die autom
 
 ## Updates
 
-Jellyfin prüft standardmäßig beim Start und alle 24 Stunden auf Updates. Für ein sofortiges Update starte **Dashboard → Geplante Aufgaben → Plugins aktualisieren**. Warte auf den Abschluss, starte Jellyfin neu und lade die Weboberfläche neu. [Versionen und Änderungen](manifest.json)
+Die [Paketliste](manifest.json) zeigt die neueste Version jedes Plugins zuerst. Ältere Einträge sind für frühere Versionen verfügbar. Jellyfin prüft standardmäßig beim Start und alle 24 Stunden auf Updates.
+
+1. Starte **Dashboard → Geplante Aufgaben → Plugins aktualisieren** einmal und warte auf den Abschluss.
+2. Starte Jellyfin neu. Falls Jellyfin das Paket erst bei diesem Start herunterlädt, warte auf das Ende der Aufgabe und starte den Server anschließend noch einmal.
+3. Kontrolliere **Dashboard → Plugins** und das aktuelle Startlog. Prüfe, welche Version tatsächlich geladen wurde. Lade dann den Browser mit <kbd>Strg</kbd> + <kbd>F5</kbd> neu.
+
+### Mehrere JellyTok-Ordner oder Plugin verschwunden
+
+Während eines Updates können mehrere Versionsordner vorhanden sein. Beim Test mit Jellyfin 12.4 und den drei Katalogversionen 0.3.2, 0.4.1 und 0.4.2 blieb nach dem Neustart nur `JellyTok_0.4.2.0` übrig. Vor dem Neustart war `Active` in mehreren `meta.json` gleichzeitig zu sehen.
+
+- **JellyTok fehlt im Dashboard:** Sichere zuerst die Ordnernamen, `version` und `status` aus jeder `meta.json` sowie die Zeilen mit `JellyTok` oder `Unable to delete` aus dem letzten Startlog. Bei Docker prüfe, ob das geöffnete Appdata-Verzeichnis zum laufenden Container gehört und Jellyfin im Plugin-Ordner schreiben und löschen darf.
+- **Saubere Neuinstallation:** Stoppe den Server. Verschiebe ausschließlich die JellyTok-Ordner als Sicherung aus dem gesamten Plugin-Verzeichnis heraus. Lass JellyBall, File Transformation und `configurations` unverändert. Starte Jellyfin, installiere JellyTok einmal über den Katalog und starte erneut. Prüfe Version und Startlog, bevor du die Sicherung entfernst.
+- **JellyTok ist aktiv, aber das Menü fehlt:** Prüfe File Transformation und suche im Startlog nach `JellyTok: Webintegration registriert`. Öffne Jellyfin Web direkt im Desktop-Browser und lade die Seite neu. Die Rotation liegt im Browserspeicher; lösche dafür keine Websitedaten.
 
 ## Hilfe
 
