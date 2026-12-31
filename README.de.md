@@ -40,7 +40,7 @@ Die Themen bestimmen die Nachbarschaft der Poster. Alle für dich freigegebenen 
 
 1. Klicke auf **+** auf einer Film- oder Folgenkarte. Alternativ öffne **JellyTok** und nutze die Bibliothek. Auf schmalen Bildschirmen findest du das Videosymbol neben der Suche. Öffne eine Serie, um einzelne Folgen auszuwählen.
 2. Wähle **zwei bis fünf** Videos. Verschiebe einen Titel mit dem Pfeil nach oben oder entferne ihn mit **×** in der Liste.
-3. Klicke auf **Rotation starten** oder auf den gewünschten ersten Titel. Beim nächsten Öffnen startet eine gespeicherte Rotation direkt.
+3. Über **JellyTok** öffnest du immer zuerst die Liste. Klicke auf **Rotation starten** oder auf den gewünschten ersten Titel. **Liste leeren** entfernt alle Einträge und beendet den Timer. Das aktuelle Video läuft weiter. Das runde Kreuz im Suchfeld löscht nur die Suche.
 
 **Schon mitten in einer Folge?** Öffne das Videosymbol unten neben den Untertiteln. Der laufende Titel kommt in die Rotation. Ist sie voll, entferne zuerst einen anderen Titel. Unter **Hinzufügen** kannst du weitere Videos wählen. Schalte JellyTok oben rechts ein. Beim Ausschalten läuft das aktuelle Video weiter, die anderen Player und der Timer werden beendet. Die Auswahl bleibt gespeichert.
 

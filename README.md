@@ -40,7 +40,7 @@ Each theme changes which posters appear together. All movies and seasons with ep
 
 1. Click **+** on a movie or episode card, or open **JellyTok** and search its library. On narrow screens, look for the video icon next to Search. Open a series to pick individual episodes.
 2. Choose **two to five** videos. Move a title up with the arrow or remove it with **×** in the list.
-3. Click **Rotation starten** or select the title you want to play first. Next time, your saved rotation opens directly in the player.
+3. **JellyTok** always opens the list first. Click **Rotation starten** or select the title you want to play first. **Liste leeren** clears all entries and stops the timer while the current video keeps playing. The round cross in the search field clears only your search.
 
 **Already watching an episode?** Open the video icon next to subtitles in the bottom bar. JellyTok adds the current video to your rotation. If all five slots are full, remove another title first. Choose more videos under **Hinzufügen** (Add), then switch JellyTok on in the top right. Switching it off keeps the current video playing, stops the other players and timer, and saves your rotation.
 
