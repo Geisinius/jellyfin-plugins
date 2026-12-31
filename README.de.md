@@ -40,7 +40,11 @@ Die Themen bestimmen die Nachbarschaft der Poster. Alle für dich freigegebenen 
 
 1. Klicke auf **+** auf einer Film- oder Folgenkarte. Alternativ öffne **JellyTok** und nutze die Bibliothek. Auf schmalen Bildschirmen findest du das Videosymbol neben der Suche. Öffne eine Serie, um einzelne Folgen auszuwählen.
 2. Wähle **zwei bis fünf** Videos. Verschiebe einen Titel mit dem Pfeil nach oben oder entferne ihn mit **×** in der Liste.
-3. Klicke auf **Rotation starten** oder auf den gewünschten ersten Titel. Beim nächsten Öffnen startet eine gespeicherte Rotation direkt. Über das Listensymbol kommst du zurück zur Auswahl.
+3. Klicke auf **Rotation starten** oder auf den gewünschten ersten Titel. Beim nächsten Öffnen startet eine gespeicherte Rotation direkt.
+
+**Schon mitten in einer Folge?** Öffne das Videosymbol unten neben den Untertiteln. Der laufende Titel kommt in die Rotation. Ist sie voll, entferne zuerst einen anderen Titel. Unter **Hinzufügen** kannst du weitere Videos wählen. Schalte JellyTok oben rechts ein. Beim Ausschalten läuft das aktuelle Video weiter, die anderen Player und der Timer werden beendet. Die Auswahl bleibt gespeichert.
+
+Das Menü öffnet sich im Player unten rechts, auf der Startseite mittig. Unter **Optionen** kannst du Timer und Schalter dauerhaft in der Playerleiste anzeigen. Deaktiviere **Beim Wechsel automatisch abspielen**, wenn ein pausierter Titel beim Zurückwechseln pausiert bleiben soll.
 
 | Aktion | Bedienung |
 |---|---|
@@ -48,8 +52,9 @@ Die Themen bestimmen die Nachbarschaft der Poster. Alle für dich freigegebenen 
 | Zurück- / vorspulen | <kbd>←</kbd> / <kbd>→</kbd> im aktiven Jellyfin-Player |
 | Pause / weiter | Leertaste |
 | Ton, Untertitel, Qualität, Vollbild | Originale Jellyfin-Bedienelemente unten |
-| Automatisch wechseln | Dauer in der Liste festlegen, Uhrsymbol rechts zum Ein- und Ausschalten |
-| Alle Player und den Timer schließen | Zurück-Pfeil oben links, **×** rechts oder <kbd>Esc</kbd> |
+| Automatisch wechseln | Unter **Rotation** die Dauer eintippen oder mit dem Mausrad über Minuten oder Sekunden ändern. **Autoscroll** einschalten. |
+| Auswahl schließen | **×** oder <kbd>Esc</kbd>. Während der Bearbeitung läuft das Video weiter, der Timer wartet. |
+| Alle Player und den Timer schließen | Zurück-Pfeil oben links oder <kbd>Esc</kbd> bei geschlossener Auswahl |
 
 **Beispiel:** Stelle `2 Min. 15 Sek.` ein und aktiviere Autoscroll. Nach 2:15 Minuten Wiedergabe wechselt JellyTok zum nächsten Platz, nach dem letzten wieder zum ersten. Pausen und Ladezeiten zählen nicht mit. Die Dauer (0:01 bis 60:00), Auswahl und Positionen bleiben pro Server und Nutzer in diesem Browser gespeichert. Beim Öffnen ist der Timer aus.
 
@@ -63,7 +68,9 @@ Jellyfin prüft standardmäßig beim Start und alle 24 Stunden auf Updates. Für
 
 **Menüpunkt fehlt:** Prüfe unter Plugins, ob File Transformation und das gewünschte Plugin aktiv sind. Öffne die vom Server gelieferte Weboberfläche direkt im Browser. Apps mit eigener Weboberfläche, etwa auf Smart-TVs, können die Erweiterungen auslassen.
 
-**Ein Titel fehlt:** JellyTok zeigt bis zu 50 Treffer pro Abfrage. Suche gezielt nach dem Titel. Nach Bibliotheksänderungen die Seite neu laden. JellyBall zeigt Staffeln anstelle einzelner Folgen.
+JellyTok ist für Jellyfin Web im Browser gedacht. Bei erkanntem TV-Layout, auf iOS/iPadOS und in inkompatiblen Apps bleiben die Bedienelemente ausgeblendet.
+
+**Ein Titel fehlt:** Die Startliste zeigt bis zu 20 Titel, Suche und Folgenliste je bis zu 50. Suche gezielt nach dem Titel. Nach Bibliotheksänderungen die Seite neu laden. JellyBall zeigt Staffeln anstelle einzelner Folgen.
 
 **Video startet nicht oder ruckelt:** Tippe auf „Wiedergabe starten“, falls der Browser Autoplay blockiert. Probiere zunächst zwei Plätze. Auch pausierte Player können Speicher belegen und auf dem Server weiter transkodieren.
 

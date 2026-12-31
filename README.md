@@ -40,7 +40,11 @@ Each theme changes which posters appear together. All movies and seasons with ep
 
 1. Click **+** on a movie or episode card, or open **JellyTok** and search its library. On narrow screens, look for the video icon next to Search. Open a series to pick individual episodes.
 2. Choose **two to five** videos. Move a title up with the arrow or remove it with **×** in the list.
-3. Click **Rotation starten** or select the title you want to play first. Next time, your saved rotation opens directly in the player. Use the list icon to edit it.
+3. Click **Rotation starten** or select the title you want to play first. Next time, your saved rotation opens directly in the player.
+
+**Already watching an episode?** Open the video icon next to subtitles in the bottom bar. JellyTok adds the current video to your rotation. If all five slots are full, remove another title first. Choose more videos under **Hinzufügen** (Add), then switch JellyTok on in the top right. Switching it off keeps the current video playing, stops the other players and timer, and saves your rotation.
+
+The panel opens at the bottom right during playback and in the center on the home screen. Under **Optionen** (Options), you can keep the timer and power switch in the player bar. Turn off **Beim Wechsel automatisch abspielen** to keep a paused video paused when you return to it.
 
 | Action | Controls |
 |---|---|
@@ -48,8 +52,9 @@ Each theme changes which posters appear together. All movies and seasons with ep
 | Seek backward / forward | <kbd>←</kbd> / <kbd>→</kbd> in the active Jellyfin player |
 | Pause / resume | Space |
 | Audio, subtitles, quality, fullscreen | Jellyfin’s own controls at the bottom |
-| Switch automatically | Set the interval in the list. Toggle the clock on the right. |
-| Close all players and stop the timer | Back arrow at the top left, **×** on the right, or <kbd>Esc</kbd> |
+| Switch automatically | Under **Rotation**, type an interval or scroll over the minutes or seconds field. Turn on **Autoscroll**. |
+| Close the panel | **×** or <kbd>Esc</kbd>. While editing, playback continues and the timer pauses. |
+| Close all players and stop the timer | Back arrow at the top left or <kbd>Esc</kbd> with the panel closed |
 
 **Example:** Enter `2 Min. 15 Sek.` and enable Autoscroll. After 2:15 of playback, JellyTok switches to the next slot, wrapping back to the first after the last. Pausing and buffering stop the countdown. Your browser remembers the interval (0:01 to 60:00), selection, and positions separately for each server and user. The timer starts off each time you open JellyTok.
 
@@ -63,7 +68,9 @@ By default, Jellyfin checks at startup and every 24 hours. To update now, run **
 
 **Missing menu entry?** Check that File Transformation and the plugin are active. Open the web interface served by your Jellyfin server directly in a browser. Apps that bundle their own web client, including some smart TV apps, may omit these extensions.
 
-**Missing title?** JellyTok shows up to 50 results per query. Search for a specific title. Reload the page after library changes. JellyBall shows seasons instead of individual episodes.
+JellyTok is designed for Jellyfin Web in a browser. Controls are hidden on iOS/iPadOS and when JellyTok detects TV layout or an incompatible app.
+
+**Missing title?** The initial list shows up to 20 titles. Search and episode lists show up to 50 results each. Search for a specific title. Reload the page after library changes. JellyBall shows seasons instead of individual episodes.
 
 **Playback won’t start or stutters?** Tap “Wiedergabe starten” if your browser blocks autoplay. Try two slots first. Paused players can still use memory and keep server transcoding jobs running.
 
