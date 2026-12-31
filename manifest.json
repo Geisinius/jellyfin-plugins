@@ -36,6 +36,14 @@
     "description": "Zwischen zwei bis fünf Jellyfin-Playern wechseln, auch mit Autoscroll. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.4.2.0",
+        "changelog": "JellyTok öffnet zuerst die Auswahl. Liste leeren, transparente Listen und neue Schaltfläche zum Zurücksetzen der Suche. Playerleiste wird erneut geprüft und Hintergrundplayer werden gezielt geschlossen.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Geisinius/jellyfin-plugins/main/packages/JellyTok-0.4.2-Jellyfin-12.4.zip",
+        "checksum": "47c898c0417ef2620a7896a70ae754a3",
+        "timestamp": "2026-12-31T02:26:08Z"
+      },
+      {
         "version": "0.4.1.0",
         "changelog": "Rotation direkt im Webplayer ein- und ausschalten, laufendes Video beibehalten und Pausen je Platz merken. Kompaktes Menü unten rechts, Schiebeschalter, optionale Timer- und Schalteranzeige, Dauer per Mausrad, schnellere Startliste und Geräteprüfung.",
         "targetAbi": "12.4.0.0",
