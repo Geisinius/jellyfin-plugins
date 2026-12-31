@@ -8,6 +8,14 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.7.9.0",
+        "changelog": "Posteransicht wieder wie in 0.7.5. Keine Prüfung von Prozessorkernen oder Arbeitsspeicher.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/MediaSphere/releases/download/v0.7.9/MediaSphere-0.7.9.zip",
+        "checksum": "a96ca86ca2fa382cca7d76715c911a00",
+        "timestamp": "2026-12-31T17:26:19Z"
+      },
+      {
         "version": "0.7.8.0",
         "changelog": "Auf Geräten mit höchstens vier gemeldeten logischen Prozessoren oder höchstens 4 GiB gemeldetem RAM bleiben die Poster von Anfang an schräg. Kein nachträglicher Wechsel zur Wölbung.",
         "targetAbi": "12.4.0.0",
