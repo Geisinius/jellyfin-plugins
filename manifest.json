@@ -8,6 +8,14 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.7.5.0",
+        "changelog": "WebGL wölbt auch die Poster. Krümmung bis 200 %, Family-Filter und eine kompakte Leiste mit Kategorie und Titel.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/MediaSphere/releases/download/v0.7.5/MediaSphere-0.7.5.zip",
+        "checksum": "3b982dd7eae4fc5718be3b020a5eeee2",
+        "timestamp": "2026-12-31T16:29:54Z"
+      },
+      {
         "version": "0.6.1.0",
         "changelog": "Neue Werkzeugleiste mit Prozentwerten für Krümmung und Zoom. Der Auswahlrahmen sitzt jetzt an allen vier Posterkanten.",
         "targetAbi": "12.4.0.0",
@@ -34,6 +42,14 @@
     "overview": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen.",
     "description": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
+      {
+        "version": "0.6.1.0",
+        "changelog": "Titel aussetzen und wieder aufnehmen. Aktueller Jellyfin-Fortschritt, Auswahl über der Bibliothek, stabilere Playerübernahme und zuverlässiges Beenden mit Browser-Zurück.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/HyperZap/releases/download/v0.6.1/HyperZap-0.6.1.zip",
+        "checksum": "e2074803336e58a1dbd36c9b0e787676",
+        "timestamp": "2026-12-31T16:30:04Z"
+      },
       {
         "version": "0.5.0.0",
         "changelog": "Neuer Name für JellyTok. Gleiche Plugin-ID, gespeicherte Rotation und Optionen bleiben erhalten. Öffentliche Quellen und GPLv3.",
