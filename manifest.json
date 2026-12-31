@@ -8,6 +8,14 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.8.0.0",
+        "changelog": "Posterfarbe als Startthema, Sphere-Schalter und Bedienelemente in den vier Ecken. Themenwahl im Stil der Jellyfin-Spurauswahl. Deutsch und Englisch.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/MediaSphere/releases/download/v0.8.0/MediaSphere-0.8.0.zip",
+        "checksum": "95034671ded0b63a139c83ba477bb20d",
+        "timestamp": "2026-12-31T20:07:06Z"
+      },
+      {
         "version": "0.7.9.0",
         "changelog": "Posteransicht wieder wie in 0.7.5. Keine Prüfung von Prozessorkernen oder Arbeitsspeicher.",
         "targetAbi": "12.4.0.0",
@@ -74,6 +82,14 @@
     "overview": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen.",
     "description": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
+      {
+        "version": "0.7.0.0",
+        "changelog": "Start und Aus mit eigenen Symbolen und Farben. Direkte Playeraktionen, Timer per Mausrad, persönliche Vorschläge und optionales Plus auch in Staffeln. Deutsch und Englisch.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/HyperZap/releases/download/v0.7.0/HyperZap-0.7.0.zip",
+        "checksum": "52920d110302f29419d01ab4cc6637bc",
+        "timestamp": "2026-12-31T20:07:17Z"
+      },
       {
         "version": "0.6.3.0",
         "changelog": "Mehr Platz für Titel: Die Nummern links in der Rotationsliste entfallen. Fehlt das laufende Video, steht es unter Hinzufügen über der Suche.",
