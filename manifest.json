@@ -8,6 +8,14 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.8.1.0",
+        "changelog": "Sphere schaltet jetzt auch die Vignette und die Eckverläufe aus. Die flache Posterwand bleibt bis zum Rand ungedimmt.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/MediaSphere/releases/download/v0.8.1/MediaSphere-0.8.1.zip",
+        "checksum": "7a110efc7fd3437b834fc1d5528f39cd",
+        "timestamp": "2026-12-31T20:46:35Z"
+      },
+      {
         "version": "0.8.0.0",
         "changelog": "Posterfarbe als Startthema, Sphere-Schalter und Bedienelemente in den vier Ecken. Themenwahl im Stil der Jellyfin-Spurauswahl. Deutsch und Englisch.",
         "targetAbi": "12.4.0.0",
