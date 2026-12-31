@@ -8,6 +8,14 @@
     "description": "Filme und Staffeln auf einer gewölbten Posterwand entdecken. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.6.1.0",
+        "changelog": "Neue Werkzeugleiste mit Prozentwerten für Krümmung und Zoom. Der Auswahlrahmen sitzt jetzt an allen vier Posterkanten.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/MediaSphere/releases/download/v0.6.1/MediaSphere-0.6.1.zip",
+        "checksum": "d39011168b9eca56f6f06c7309709174",
+        "timestamp": "2026-12-31T04:20:09Z"
+      },
+      {
         "version": "0.6.0.0",
         "changelog": "Neuer Name für JellyBall. Gleiche Plugin-ID, öffentliche Quellen und GPLv3.",
         "targetAbi": "12.4.0.0",
