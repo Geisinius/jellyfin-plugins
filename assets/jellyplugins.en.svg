@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="title desc">
-  <title id="title">JellyBall and JellyTok</title>
+  <title id="title">MediaSphere and HyperZap</title>
   <desc id="desc">A curved wall of purple tiles and three turquoise video cards with a play icon.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2=".3">
@@ -61,8 +61,8 @@
     </g>
     <g text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif">
       <g font-weight="700" font-size="54" letter-spacing="-2" fill="#f8faff">
-        <text x="300" y="270">Jelly<tspan fill="#ccaaff">Ball</tspan></text>
-        <text x="900" y="270">Jelly<tspan fill="#73e8fa">Tok</tspan></text>
+        <text x="300" y="270">Media<tspan fill="#ccaaff">Sphere</tspan></text>
+        <text x="900" y="270">Hyper<tspan fill="#73e8fa">Zap</tspan></text>
       </g>
       <g font-size="22" fill="#c1cce1">
         <text x="300" y="311">Explore your library</text>
