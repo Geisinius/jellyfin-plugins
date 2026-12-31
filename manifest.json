@@ -43,6 +43,14 @@
     "description": "Wie früher durch Fernsehkanäle zappen – mit eigenen Filmen und Folgen, ohne eine Szene zu verpassen. Für Jellyfin Web mit File Transformation 3.x.",
     "versions": [
       {
+        "version": "0.6.2.0",
+        "changelog": "Unter Hinzufügen erscheint das aktuell laufende Video direkt über der Suche, wenn es in der Rotation fehlt.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Geisinius/HyperZap/releases/download/v0.6.2/HyperZap-0.6.2.zip",
+        "checksum": "5e9345c8366357bdc5349e94b9bc662d",
+        "timestamp": "2026-12-31T16:53:58Z"
+      },
+      {
         "version": "0.6.1.0",
         "changelog": "Titel aussetzen und wieder aufnehmen. Aktueller Jellyfin-Fortschritt, Auswahl über der Bibliothek, stabilere Playerübernahme und zuverlässiges Beenden mit Browser-Zurück.",
         "targetAbi": "12.4.0.0",
